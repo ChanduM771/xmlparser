@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">lab4</string>
+    <string name="error_parsing_xml">Error parsing XML</string>
+</resources>

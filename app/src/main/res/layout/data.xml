@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Student>
+    <student>
+        <name>Chandu</name>
+        <roll>20</roll>
+        <course>cse</course>
+    </student>
+    <student>
+        <name>Mohan</name>
+        <roll>21</roll>
+        <course>cse</course>
+    </student>
+</Student>
